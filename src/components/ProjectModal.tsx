@@ -211,7 +211,7 @@ export function ProjectModal({ project, onClose, onCategoryClick }: ProjectModal
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={imageUrl}
-                alt={project.title}
+                alt={project.imageAlt || project.title}
                 className="w-full h-auto block"
               />
             </div>

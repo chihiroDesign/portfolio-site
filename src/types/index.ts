@@ -5,6 +5,7 @@ export interface Project {
   description: string;
   thumbnail?: string;
   imageUrl?: string;
+  imageAlt?: string;
   images?: string[];
   galleryImages?: { src: string; alt: string }[];
   videoUrl?: string;

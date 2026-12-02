@@ -166,7 +166,7 @@ export function ProjectCard({ project, onClick }: ProjectCardProps) {
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={finalSrc}
-            alt={project.title}
+            alt={project.imageAlt || project.title}
             className="w-full h-auto block object-cover transition-transform duration-500 group-hover:scale-105"
             onError={handleImgError}
             loading="lazy"
