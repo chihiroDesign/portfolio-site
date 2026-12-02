@@ -1,5 +1,26 @@
 [
   {
+    "id": "komorebi-loft-ai-architecture-film",
+    "title": "上は寝室、下はリビング。階段に収納を組み込んだロフト",
+    "description": "架空の注文住宅を題材にした24秒の自主制作建築映像。入口からロフトへ続く空間と、収納付き階段が組み上がる過程を、木目や午後の光とともに描きました。3Dプリビズで動線を設計し、MagnificでAI映像化しています。",
+    "imageUrl": "/images/komorebi-loft-thumb.jpg",
+    "linkMovie": "https://www.youtube.com/watch?v=k_mYMX_IcQ8",
+    "category": [
+      "AI Work",
+      "Video Edit",
+      "Original"
+    ],
+    "date": "2026/12",
+    "tools": [
+      "3Dプリビズ",
+      "Magnific"
+    ],
+    "charge": "企画/動線設計/3Dプリビズ/AI映像化",
+    "developmentScale": "1名",
+    "featured": true,
+    "order": -1
+  },
+  {
     "id": "creative-ai-digest-motion-logo",
     "title": "Creative AI Digest｜SUNO × Seedance 2.5 モーションロゴ",
     "description": "番組ロゴと約10秒の音源から、オープニング用のモーションロゴを制作。SUNOでタイトルコールを含む音源を作り、Magnific SpaceからSeedance 2.5へ素材と動きの指示を渡して映像化しました。生成映像の音声を外し、元の音源に差し替えて仕上げています。掲載動画では、素材準備から音づくり、映像生成、仕上げまでの手順を紹介しています。",
