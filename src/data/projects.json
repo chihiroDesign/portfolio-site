@@ -1,5 +1,28 @@
 [
   {
+    "id": "velune-perfume-360-ai-video",
+    "title": "香水瓶の三面図から、カメラが一周する商品映像を作る｜高梨澪のAI映像制作",
+    "description": "架空の香水「velune / petal air」の三面図を参照して正面の開始画像を制作し、カメラが瓶を一周する約83秒の商品映像に仕上げました。AIプレゼンター・高梨澪が制作過程を案内する、CHIHIROの自主制作です。",
+    "imageUrl": "/images/velune-perfume-360-cover.jpg",
+    "linkMovie": "https://www.youtube.com/watch?v=KP9Z6o6Rsac",
+    "linkDoc": "https://note.com/chihirodesign/n/nd381d3b37dfd",
+    "linkDocLabel": "制作手順を読む",
+    "category": [
+      "AI Work",
+      "Video Edit",
+      "Original"
+    ],
+    "date": "2026/12",
+    "tools": [
+      "AI画像生成",
+      "AI動画生成"
+    ],
+    "charge": "企画/開始画像制作/AI映像制作",
+    "developmentScale": "1名",
+    "featured": true,
+    "order": -2
+  },
+  {
     "id": "komorebi-loft-ai-architecture-film",
     "title": "上は寝室、下はリビング。階段に収納を組み込んだロフト",
     "description": "架空の注文住宅を題材にした24秒の自主制作建築映像。入口からロフトへ続く空間と、収納付き階段が組み上がる過程を、木目や午後の光とともに描きました。3Dプリビズで動線を設計し、MagnificでAI映像化しています。",
