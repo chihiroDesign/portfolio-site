@@ -1,5 +1,37 @@
 [
   {
+    "id": "business-scene-three-person-conversation-ai-video",
+    "title": "ビジネスシーン3人会話 生成｜受付の分担を決めるワンカット",
+    "description": "翌朝の説明会に向け、営業の上司と若手2人が受付の分担を決める約24秒のワンカット映像。ElevenLabsで制作した会話音声と開始画を参照し、Dreamina本家のSeedance 2.5で実写風の映像と会話を1080p生成。オリジナルBGMを加えたCHIHIROの自主制作です。",
+    "imageUrl": "/images/business-scene-three-person-conversation.jpg",
+    "imageAlt": "翌朝の説明会に向け、上司と若手2人が受付の分担を話し合う実写風AI映像のサムネイル。",
+    "videoFile": "/videos/business-scene-three-person-conversation.mp4",
+    "linkMovie": "https://www.youtube.com/watch?v=PoPYOeduoHs",
+    "linkDoc": "https://note.com/chihirodesign/n/n8722f5e095b0",
+    "linkDocLabel": "制作記事を読む",
+    "extraLinks": [
+      {
+        "label": "YouTubeで見る",
+        "url": "https://www.youtube.com/watch?v=PoPYOeduoHs"
+      }
+    ],
+    "category": [
+      "AI Work",
+      "Video Edit",
+      "Original"
+    ],
+    "date": "2026/12",
+    "tools": [
+      "ElevenLabs",
+      "Dreamina Seedance 2.5",
+      "オリジナルBGM"
+    ],
+    "charge": "会話音声/開始画/AI映像生成/BGM制作",
+    "developmentScale": "1名",
+    "featured": true,
+    "order": -3
+  },
+  {
     "id": "velune-perfume-360-ai-video",
     "title": "香水瓶の三面図から、カメラが一周する商品映像を作る｜高梨澪のAI映像制作",
     "description": "架空の香水「velune / petal air」の三面図を参照して正面の開始画像を制作し、カメラが瓶を一周する約83秒の商品映像に仕上げました。AIプレゼンター・高梨澪が制作過程を案内する、CHIHIROの自主制作です。",
